@@ -110,3 +110,4 @@ def get_objects():
     """Fonction qui récupère les objets sélectionnés."""
     objects = cmds.ls(type="transform", selection=True)
     return objects
+# correction
