@@ -165,3 +165,4 @@ class RandomAnimatorGenerator(QWidget):
         self.create_button.clicked.connect(self.send_parameters_value)
 
         layout.addWidget(self.create_button)
+# correction
